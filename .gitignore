@@ -1,0 +1,22 @@
+# PlatformIO
+.pio/
+.vscode/
+build/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+.idea/
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
